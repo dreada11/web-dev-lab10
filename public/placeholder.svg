@@ -1,0 +1,9 @@
+<svg xmlns="http://w3.org" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#fde8ef" />
+  <rect x="145" y="130" width="110" height="160" rx="24" fill="#ffeae4" stroke="#e87a64" stroke-width="6" />
+  <rect x="170" y="95" width="60" height="35" rx="8" fill="#e88ca5" />
+  <circle cx="200" cy="210" r="26" fill="#e87a64" opacity="0.25" />
+  <text x="200" y="335" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#7c6868">
+    Peach &amp; Bloom
+  </text>
+</svg>
