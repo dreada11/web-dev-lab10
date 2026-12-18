@@ -1,0 +1,129 @@
+.backBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.backBtn:hover {
+  background: var(--bg-soft);
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 32px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+}
+
+.image {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  background: var(--bg-pink-soft);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.category {
+  align-self: flex-start;
+  background: var(--bg-pink-soft);
+  color: var(--color-primary);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.meta {
+  display: flex;
+  gap: 16px;
+  font-size: 0.95rem;
+}
+
+.inStock {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.outOfStock {
+  color: var(--text-muted);
+}
+
+.rating {
+  color: #d9822b;
+  font-weight: 600;
+}
+
+.description {
+  margin: 0;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.priceRow {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.price {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.addBtn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.addBtn:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+.addBtn:disabled {
+  background: #e5d5d2;
+  color: #8f7e7e;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .card {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+
+  .image {
+    height: 260px;
+  }
+}

@@ -1,0 +1,74 @@
+.hero {
+  background: linear-gradient(120deg, var(--bg-soft), var(--bg-pink-soft));
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  margin-bottom: 24px;
+}
+
+.heroTitle {
+  margin: 0 0 6px;
+  font-size: 1.75rem;
+  color: var(--text-main);
+}
+
+.heroSubtitle {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.catalogLayout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  grid-template-areas: "sidebar content";
+  gap: 24px;
+  align-items: start;
+}
+
+.sidebarArea {
+  grid-area: sidebar;
+}
+
+.contentArea {
+  grid-area: content;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.grid > * {
+  flex: 1 1 250px;
+  max-width: calc(33.333% - 14px);
+}
+
+@media (max-width: 1024px) {
+  .grid > * {
+    max-width: calc(50% - 10px);
+  }
+}
+
+@media (max-width: 768px) {
+  .catalogLayout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "sidebar"
+      "content";
+  }
+
+  .grid > * {
+    max-width: 100%;
+    flex-basis: 100%;
+  }
+}

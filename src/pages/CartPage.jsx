@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { useCart } from '../../hooks/useCart';
+import { useCart } from '../hooks/useCart';
 import { calculateCartTotals } from '../utils/calculations';
 import { formatPrice } from '../utils/formatters';
 import styles from './CartPage.module.css';
