@@ -1,7 +1,10 @@
 import { NavLink, Link, Outlet } from 'react-router-dom';
+import { useCart } from '../../hooks/useCart';
 import styles from './Layout.module.css';
 
 export default function Layout() {
+  const { totalItems } = useCart();
+
   const getLinkClass = ({ isActive }) =>
     isActive ? `${styles.link} ${styles.activeLink}` : styles.link;
 
@@ -19,7 +22,7 @@ export default function Layout() {
               Каталог
             </NavLink>
             <NavLink to="/cart" className={getLinkClass}>
-              Корзина
+              Корзина {totalItems > 0 ? `(${totalItems})` : ''}
             </NavLink>
             <NavLink to="/checkout" className={getLinkClass}>
               Оформление
@@ -33,7 +36,7 @@ export default function Layout() {
       </main>
 
       <footer className={styles.footer}>
-        <p>© 2026 Peach &amp; Bloom — Интернет-магазин уходовой и декоративной косметики</p>
+        <p>© 2026 Peach &amp; Bloom - Интернет-магазин уходовой и декоративной косметики</p>
       </footer>
     </div>
   );
